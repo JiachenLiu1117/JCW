@@ -1,5 +1,15 @@
 # JCW · 更新日志 / Changelog
 
+## [2.10.0](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.10.0)
+
+- 试试「生成咖啡包装效果图，保存到下载/未命名文件夹/包装.png」。输入「图片保存在哪里」查看图库原件路径。「保存到下载/包装.webp」可本地转存。Mac 可直接切换权限。未选项目时自动使用应用旁的 default 子目录，无法写入时回退到个人目录。
+- Try “Generate a packaging mockup, save to Downloads/Design/Box.png”. Ask “Where is my image” for the gallery path or “Save image as Box.webp” to export locally. Mac permission choices are available without picking a project. Unassigned tasks use separate folders under default beside the app, with a per-user fallback.
+
+
+- 离线识别物体、点选、自动及手动拆层和背景修复。聊天显示本机图片与视频，支持本地链接、缩放和复制。新增 PNG、JPEG、WebP 选择和纯聊天流式显示。
+- Offline detection, picking, automatic and manual layers, local background repair, inline media, local links, zoom, copy, selectable PNG/JPEG/WebP and streaming chat.
+- 包含离线模型，需下载完整客户端。Mac 为未公证预览版，尚未实机验证。 / Full in-app update includes offline weights. Mac is an unnotarized preview without hardware testing.
+
 ## [2.9.9](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.9)
 
 - 新增本地设计画布、图层、手绘套索、矩形重绘、批量生图和品牌套图。自动模式首稿使用 Image 2，编辑使用 2.6 Flare。局部重绘会上传完整画板。请重建旧版图片计划。
