@@ -1,5 +1,12 @@
 # JCW · 更新日志 / Changelog
 
+### Windows 3.0.1
+
+工作技能、WPS 模板、可选市场、输出偏好、按项目显示计划、JCW 标识与自动小版本更新。Mac 保持 2.10.0。
+
+Work skills, WPS templates, market selection, style preferences, project-scoped schedules, revised JCW mark and automatic same-major updates. Mac remains at 2.10.0.
+
+
 ### [Windows 3.0.0](https://github.com/JiachenLiu1117/JCW/releases/tag/v3.0.0)
 
 [下载 Windows x64 单文件版](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.0/JCW-3.0.0.exe) · [Mac 继续使用 2.10.0](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.10.0)
