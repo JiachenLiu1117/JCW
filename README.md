@@ -1,8 +1,20 @@
 # JCW · Jiachen Workshop
 
-**Windows x64 · 2.9.0** · [更新日志 / Changelog](CHANGELOG.md) · [简体中文](#简体中文) · [English](#english) · [Releases](https://github.com/JiachenLiu1117/JCW/releases/latest)
+**Windows x64 + macOS Universal Preview · 2.9.0** · [更新日志 / Changelog](CHANGELOG.md) · [简体中文](#简体中文) · [English](#english) · [Releases](https://github.com/JiachenLiu1117/JCW/releases/latest)
 
 ## 简体中文
+
+### macOS 预览版 · Apple 芯片和 Intel
+
+[下载 JCW 2.9.0 通用包](https://github.com/JiachenLiu1117/JCW/releases/download/v2.9.0/JCW-2.9.0-macOS.zip)，适用于 macOS 14 及以上。解压后将 JCW.app 拖到“应用程序”。**仅有本地签名，未经 Apple 公证，尚未在 Mac 实机验证，系统可能阻止打开。** 请遵循 [Apple 安全提示](https://support.apple.com/zh-cn/102445)。
+
+- 首次启动选择语言并输入自己的 OpenAI 官方 API Key。密钥只在本次运行中使用。聊天记录以明文保存在本机 ~/Library/Application Support/JCW。发送内容及任务所需上下文会提交给 OpenAI。
+- 输入“打开项目”“新聊天”“打开设置”“生成交接 MD”等可在本地操作。右键移除项目会删除关联聊天，保留磁盘文件。交接 MD 是最近对话摘录，保存在下载目录，分享前请检查内容。
+- 仅聊天直接连接 OpenAI。项目默认只读，可授权写入。首次项目任务从 npm 下载并校验对应架构的 Codex CLI 0.130.0。仅对信任的项目授权。
+- 启动时检查 mac-latest.json。发现新版会点亮下载按钮，验证后在 Finder 显示 ZIP。退出应用，解压并手动替换。更新日志需手动关闭。
+- 本预览尚不含 Windows 版的内置浏览器、定时任务、长期任务队列、语音输入及第三方接口。下文功能说明适用于 Windows。
+
+### Windows x64
 
 JCW 是独立开发的 Windows 编程工作台。一个 EXE 内置简体中文和 English，首次启动选择语言，以后可在设置中切换。它使用本地 Codex CLI 引擎，并非 OpenAI 官方应用。
 
@@ -45,6 +57,18 @@ JCW 是独立开发的 Windows 编程工作台。一个 EXE 内置简体中文�
 **安全与更新**　只打开可信项目。终端使用当前 Windows 账户权限，独立于模型沙箱。电脑操作只支持 Windows 可访问控件，网页操作只列出支持的链接和按钮。首次使用新版和检测到更新时会弹出日志。点击下载后自动校验签名与文件完整性，重新打开生效。更新清单签名不等于 Windows 代码签名。
 
 ## English
+
+### macOS preview · Apple silicon and Intel
+
+[Download JCW 2.9.0 Universal](https://github.com/JiachenLiu1117/JCW/releases/download/v2.9.0/JCW-2.9.0-macOS.zip) for macOS 14 or later. Unzip and drag JCW.app to Applications. **Ad hoc signed only, not Apple notarized or tested on a Mac. macOS may block launch.** Follow [Apple’s guidance](https://support.apple.com/en-us/102445).
+
+- Choose a language and enter your own OpenAI API key. The key stays in memory for this session. Chat history is stored locally as plain text in ~/Library/Application Support/JCW. Requests and relevant context go to OpenAI.
+- “Open project”, “New chat”, “Open settings” and “Export handoff” run locally. Right-click to remove a project and its chats while keeping files. Review Markdown excerpts in Downloads before sharing.
+- Chat connects directly to OpenAI. Projects start read-only with optional write access for trusted folders. The first project task downloads and verifies Codex CLI 0.130.0 from npm for your Mac.
+- Startup checks mac-latest.json. When Download lights up, click to verify and reveal the ZIP in Finder. Quit, unzip and replace the app manually. Dismiss release notes when finished.
+- The preview omits the Windows browser, scheduling, long-task queue, dictation and third-party endpoints. The remaining features below describe Windows.
+
+### Windows x64
 
 JCW is an independent Windows coding workspace powered by a local Codex CLI engine. It is not an official OpenAI app. **One executable includes English and Simplified Chinese.** Pick a language on first launch or switch in Settings.
 

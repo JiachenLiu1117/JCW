@@ -2,6 +2,14 @@
 
 ## [2.9.0](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.0)
 
+### macOS · Universal Preview
+
+- 简体中文和 English 内置于同一个通用包。新增 OpenAI 聊天、项目权限、本地快捷操作、交接 MD 和独立签名更新清单。仅本地签名，未经 Apple 公证及 Mac 实机测试。下载更新后需手动替换。
+- One bilingual app for Intel and Apple silicon. Includes OpenAI chat, project permissions, local actions, Markdown handoff and a signed macOS update feed. Ad hoc signed, not notarized or tested on a Mac. Replace the app manually after downloading.
+- JCW-2.9.0-macOS.zip SHA-256 `2E757077DC3C0A9AA85354CA3D67B7140631EC4958ED803EC26B72664EF732BB`
+
+### Windows x64
+
 ### 简体中文
 
 - 长对话会提示生成 Markdown 交接文件。按 **Ctrl+Shift+H** 可随时预览，本地整理不消耗模型 Token。
