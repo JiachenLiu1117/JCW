@@ -1,5 +1,11 @@
 # JCW · 更新日志 / Changelog
 
+## [2.9.7](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.7)
+
+- Mac 纯聊天刷新代理、使用新连接和流式接收。检测网络无需密钥，刷新模型会标记账号未列出的选项。双端聊天断线保留草稿，提交状态不明时不自动重发。
+- Mac chat refreshes proxy settings, opens fresh connections and receives streamed responses. Test connectivity without a key or refresh account models. Both clients retain drafts on disconnect and avoid replay when delivery is uncertain.
+- Mac 为未公证预览版，尚未在 Mac 实机验证。 / Mac is an unnotarized preview, not tested on Mac hardware.
+
 ## [2.9.6](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.6)
 
 - 运行时新建独立任务。最多四条计划并行。内置电脑操作增加边缘提示、JCW 标记和执行前 Esc 取消。Windows 可同步更新固定入口 JCW.exe。
