@@ -1,5 +1,11 @@
 # JCW · 更新日志 / Changelog
 
+## [2.9.5](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.5)
+
+- 补齐当前任务的右键删除入口，增加 ⋯ 菜单。关闭窗口最小化。支持用对话创建和管理计划、按名称调用插件与技能。交互审批可选一次、两小时或完全访问。每条计划可单独确认持久完全访问，默认只读。
+- Right-click or use ⋯ to delete tasks. Closing minimizes JCW. Create and manage schedules and invoke tools by name from chat. Choose one-time, two-hour or full access approvals. Each schedule can receive persistent full access after confirmation and defaults to read-only.
+- Mac 为未公证预览版，尚未在 Mac 实机验证。 / Mac is an unnotarized preview, not tested on Mac hardware.
+
 ## [2.9.4](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.4)
 
 - Mac 侧栏显示版本与检查结果，支持手动检查、失败重试和 GitHub 备用下载入口。只读位置尝试改装到个人应用程序目录。安装后可以重启新版，确认启动后再退出旧版。Windows 同步发布，沿用现有安装流程。
