@@ -1,5 +1,21 @@
 # JCW · 更新日志 / Changelog
 
+## [2.9.1](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.1)
+
+### 简体中文
+
+- 双端可在输入框下切换模型并记住选择。设置内可验证 OpenAI Key 并获取模型。
+- Mac 纯聊天与 Windows 使用相同的 Responses 接口。项目模式使用 HTTP，避免 WebSocket 重连。空响应和接口错误会提示并恢复草稿。
+- Mac 增加本地工具、推理滑块、文件查找、浏览器、应用启动、项目交接、只读队列与定时任务。尚未在 Mac 实机测试或经 Apple 公证。
+- 签名数据包在应用内更新模型预设、指令别名和模板。程序升级仍需安装包。
+
+### English
+
+- Both apps offer direct model selection, selection persistence and OpenAI model discovery.
+- Mac chat uses Responses, matching Windows. Project mode uses HTTP to avoid WebSocket retries. Empty replies and request errors restore the draft.
+- The Mac preview adds local tools, reasoning slider, file lookup, browser, app launching, handoffs, read-only queue and schedules. Not Apple notarized or tested on a Mac.
+- Signed data packs update presets, aliases and templates in-app. Code upgrades still require packages.
+
 ## [2.9.0](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.0)
 
 ### macOS · Universal Preview
