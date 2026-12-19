@@ -1,5 +1,25 @@
 # JCW · 更新日志 / Changelog
 
+### Windows 3.0.15
+
+#### 简体中文
+
+- 确认和取消按钮在操作位置附近显示。按 Esc 取消，长说明可以滚动。
+- 听写直接写入聊天框。再点麦克风保留文字，按 Esc 撤销本次听写。
+- 左侧默认显示所有项目的历史任务。浏览器、设置和预览在右栏打开。
+- 在聊天里输入“每天 09:30 检查项目”或“每半小时列出项目文件”。明确时间由本机解析，模糊时间可使用模型估算。请核对下次执行时间。保持 JCW 运行，最小化后仍可执行。
+- 简单计算、定时提醒和项目顶层文件统计可在本机运行。输入“本地化统计”查看常用功能，“清除本机学习记录”重置。模型任务使用你自己的 API Key。
+- 本次更新仅适用于 Windows x64。Mac 预览版保留在 2.10.0。
+
+#### English
+
+- Compact confirmations appear near the action. Press Esc to cancel and scroll for longer details.
+- Dictate into the chat box. Click the microphone again to keep the text or press Esc to undo dictation.
+- Task history includes all projects by default. The browser, settings and previews open alongside chat.
+- Try “daily 09:30 check the project” or “every 30 minutes list project files”. JCW parses clear times locally and can ask the model to estimate vague times. Check the next run and keep JCW open or minimized.
+- Basic arithmetic, reminders and top-level file reports can run locally. Type “local usage” to see frequent actions or “reset local usage” to clear the counters and time rules. Model tasks use your own API key.
+- This update is for Windows x64. The Mac preview remains at 2.10.0.
+
 ### Windows 3.0.1
 
 工作技能、WPS 模板、可选市场、输出偏好、按项目显示计划、JCW 标识与自动小版本更新。Mac 保持 2.10.0。
