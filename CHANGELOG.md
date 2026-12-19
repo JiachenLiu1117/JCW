@@ -1,5 +1,11 @@
 # JCW · 更新日志 / Changelog
 
+## [2.9.9](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.9)
+
+- 新增本地设计画布、图层、手绘套索、矩形重绘、批量生图和品牌套图。自动模式首稿使用 Image 2，编辑使用 2.6 Flare。局部重绘会上传完整画板。请重建旧版图片计划。
+- Local design canvas, layers, freehand lasso, region edits, batch generation and brand kits. Auto uses Image 2 for drafts and 2.6 Flare for edits. Region edits send the full artboard. Recreate earlier image schedules.
+- 应用内下载完整更新并重启。图像 API 使用模拟测试，Mac 为未公证预览版，尚未实机验证。 / Full in-app download and restart. Mock image API tests. Mac is an unnotarized preview without hardware testing.
+
 ## [2.9.8](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.8)
 
 - 对话生图、改图、看图、本机图库和可定时执行的工作流。新增 Git 工作树、可选项目文件夹和计划状态颜色。Windows 区分单任务删除和批量归档，移除当前项目后可继续新建任务。Mac 可恢复最近移除的项目。

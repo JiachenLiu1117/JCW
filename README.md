@@ -1,8 +1,16 @@
 # JCW · Jiachen Workshop
 
-**Windows x64 + macOS Universal Preview · 2.9.8** · [更新日志 / Changelog](CHANGELOG.md) · [简体中文](#简体中文) · [English](#english) · [Releases](https://github.com/JiachenLiu1117/JCW/releases/latest)
+**Windows x64 + macOS Universal Preview · 2.9.9** · [更新日志 / Changelog](CHANGELOG.md) · [简体中文](#简体中文) · [English](#english) · [Releases](https://github.com/JiachenLiu1117/JCW/releases/latest)
 
 ## 简体中文
+
+### 2.9.9 · 设计画布
+
+- 输入 `打开画布`，或点击图库图片下方的「画布」。导入 PNG、JPEG 或已保存的 .jcw 工程。用滚轮缩放，拖空白平移，拖图层右下角缩放。画板外可以放素材，导出 PNG 只包含画板内区域。
+- 在画布下方输入 `添加文字 夏日`、`自动排版` 或 `提取配色`。图层、撤销、排版、配色和导出均在本地运行。点击「保存工程」将含图片的工程文件写入下载目录，文件上限约 21 MB，关闭前请手动保存。
+- 「选区重绘」拖出矩形，「套索」手动圈出要修改的部分。批准后会将**整个画板和蒙版**发送到 OpenAI。仅在本地把返回图的选区合入新图层，原图层保留。画布不提供自动物体分割。
+- 默认自动模式使用 GPT Image 2 生成首稿，带参考图的编辑和快速修改使用 GPT Image 2.6 Flare。手动选过模型的用户可输入 `图片模型 自动` 恢复自动模式。请为旧版图片计划重新确认配置并重建计划。模型可用性以账号为准。
+- 对话输入 `批量生图 3 张 雪山`（1–8 张）或 `品牌套图 黑白咖啡品牌`（标志、海报、包装、社交卡片，共 4 次调用）。每次模型请求均可能计费，取消不能撤销已提交的费用。无需 Lovart 或 Google 凭证。
 
 ### 2.9.8 · 图片、工作流和独立任务
 
@@ -18,15 +26,15 @@
 | 管理模板 | `查看工作流 海报`、`删除工作流 海报` |
 
 - 工作流最多 16 步，支持文字、生图、编辑、分析图片、导出图片和保存文本。模板、图库和导出在本机处理。图片保存在本机图库，移除聊天不会清空图库。最多 4 张参考图，合计不超过 20 MB。
-- 批准后，模型步骤会向 OpenAI 发送相应提示和图片并按用量计费。可用模型以账户权限为准，可输入 `图片模型 gpt-image-1.5` 切换。定时执行按每次批准的配置运行，模板或模型配置变动后需重建计划。失败前完成的步骤可能已计费。
+- 批准后，模型步骤会向 OpenAI 发送相应提示和图片并按用量计费。可用模型以账户权限为准，可输入 `图片模型 gpt-image-2.6-flare` 切换。定时执行按每次批准的配置运行，模板或模型配置变动后需重建计划。失败前完成的步骤可能已计费。
 - 右键「新建任务」选择项目文件夹或工作树。输入「工作树模式」可选择存放目录，从当前 Git 仓库的 HEAD 创建单独分支，未提交的改动不会复制。需要 Git 和至少一次提交。
 - 删除单条任务时请右键该任务。移除项目会影响同一目录下的关联对话。Windows 从「项目管理 → 已归档」恢复，Mac 输入「恢复项目」恢复最近移除的项目。恢复后检查暂停的计划。计划列表以颜色和文字区分状态。
-- 2.9.8 增加了执行代码，需在应用内下载完整客户端并重启一次。Mac 是未公证预览版，尚未在 Mac 实机测试。
+- 2.9.9 增加了执行代码，需在应用内下载完整客户端并重启一次。Mac 是未公证预览版，尚未在 Mac 实机测试。
 
 ### Mac 聊天连接中断
 
 - 「unexpected EOF」表示连接提前结束。打开设置，先点「检测网络（不使用密钥）」，再点「验证并获取模型」。前者只测试网络，后者会向 OpenAI 发送密钥以查询模型，不会提交对话。模型列表不保证每个模型都支持当前请求。
-- 2.9.8 的 Mac 纯聊天会刷新系统代理，使用新的 HTTP/1.1 连接接收流式响应，收到完成事件后再显示最终答案。仅在请求尚未交给连接且连接提前断开时自动再试一次。发送后断线保留草稿，手动重发可能再次计费。
+- 2.9.9 的 Mac 纯聊天会刷新系统代理，使用新的 HTTP/1.1 连接接收流式响应，收到完成事件后再显示最终答案。仅在请求尚未交给连接且连接提前断开时自动再试一次。发送后断线保留草稿，手动重发可能再次计费。
 - 可在对话中输入「检测网络」或「刷新模型」。支持系统手动 HTTPS 代理和单独设置的 SOCKS 代理，暂不解析 PAC 自动代理脚本。
 
 ### 并行任务与电脑操作
@@ -36,7 +44,7 @@
 - 内置电脑操作显示发光边框和 JCW 标记，不移动系统鼠标。Windows 控件及网页点击会标出目标位置。Mac 在内置浏览器打开页面、启动应用或打开文件夹和终端前显示提示。看到提示可按 Esc 取消尚未发出的操作。无法撤销已提交的点击，无法覆盖第三方脚本自行发出的操作。
 - Windows 建议将单文件保存为固定位置的 JCW.exe，桌面和任务栏均指向它。该入口启动时检查本机已验证更新，新版启动后会尝试同步原文件。原目录不可写或文件被占用时，可继续通过本机缓存启动新版。Mac 在可写位置更新同一个 JCW.app。
 
-### 2.9.8 · 对话、后台和权限
+### 2.9.9 · 对话、后台和权限
 
 - 直接输入「创建计划，每天九点检查项目」「每隔十分钟检查项目」「查看计划」「暂停计划 1」「恢复计划 1」「删除计划 1」。按本机时间执行。识别和管理指令在本地完成，模型执行消耗 API 额度。
 - 计划默认只读。输入「计划 1 改为完全访问」并核对项目和任务，或创建时选择完全访问。每次执行都能以当前用户权限运行命令、联网、读写或删除项目外文件。授权重启后保留。用「计划 1 改为只读」撤销后续授权。请仅授权可信项目。正在进行的操作请另行停止。
@@ -46,16 +54,16 @@
 
 **切换模型**　直接点输入框下的模型名，在下拉列表选择。打开设置，输入自己的 OpenAI API Key 并点“验证并获取模型”，可刷新当前账号的候选模型。预设列表不代表账号权限。选择不发聊天请求，使用模型才会计费。
 
-**本地操作与小更新**　打开项目、设置、搜索、交接文件、换模型等已识别的界面操作由本机处理。输入“仅本地操作”可防止未识别的指令发给模型，输入“恢复自动模式”退出。应用定期从 GitHub 检查签名数据包，更新候选模型、指令别名和快捷模板，无需替换主程序。程序代码变更和首次升级至 2.9.8 仍需安装包。两个平台同批发布，各自检查清单，不同步私人聊天、文件和密钥。
+**本地操作与小更新**　打开项目、设置、搜索、交接文件、换模型等已识别的界面操作由本机处理。输入“仅本地操作”可防止未识别的指令发给模型，输入“恢复自动模式”退出。应用定期从 GitHub 检查签名数据包，更新候选模型、指令别名和快捷模板，无需替换主程序。程序代码变更和首次升级至 2.9.9 仍需安装包。两个平台同批发布，各自检查清单，不同步私人聊天、文件和密钥。
 
 ### macOS 预览版 · Apple 芯片和 Intel
 
-[下载 JCW 2.9.8 通用包](https://github.com/JiachenLiu1117/JCW/releases/download/v2.9.8/JCW-2.9.8-macOS.zip)，适用于 macOS 14 及以上。首次安装时将 JCW.app 放入可写的“应用程序”目录。**仅有本地签名，未经 Apple 公证，尚未在 Mac 实机验证，系统可能阻止打开。** 请遵循 [Apple 安全提示](https://support.apple.com/zh-cn/102445)。
+[下载 JCW 2.9.9 通用包](https://github.com/JiachenLiu1117/JCW/releases/download/v2.9.9/JCW-2.9.9-macOS.zip)，适用于 macOS 14 及以上。首次安装时将 JCW.app 放入可写的“应用程序”目录。**仅有本地签名，未经 Apple 公证，尚未在 Mac 实机验证，系统可能阻止打开。** 请遵循 [Apple 安全提示](https://support.apple.com/zh-cn/102445)。
 
 - 首次启动选择语言并输入自己的 OpenAI 官方 API Key。密钥只在本次运行中使用。聊天记录以明文保存在本机 ~/Library/Application Support/JCW。发送内容及任务所需上下文会提交给 OpenAI。
 - 输入“打开项目”“新聊天”“打开设置”“生成交接 MD”等可在本地操作。右键移除项目会删除关联聊天，保留磁盘文件。交接 MD 是最近对话摘录，保存在下载目录，分享前请检查内容。
 - 仅聊天直接连接 OpenAI。项目默认只读，可授权写入。首次项目任务从 npm 下载并校验对应架构的 Codex CLI 0.130.0。仅对信任的项目授权。
-- **更新**　2.9.8 在侧栏显示版本和检查状态。启动时及每 6 小时自动检查，失败时尝试备用 GitHub 接口并自动重试。没有新版时也可点「检查更新」。点击「下载并安装」后校验并安装，再点「立即重启」。新版确认启动后旧进程才会退出。重启前请结束正在执行的任务。
+- **更新**　2.9.9 在侧栏显示版本和检查状态。启动时及每 6 小时自动检查，失败时尝试备用 GitHub 接口并自动重试。没有新版时也可点「检查更新」。点击「下载并安装」后校验并安装，再点「立即重启」。新版确认启动后旧进程才会退出。重启前请结束正在执行的任务。
 - 原位置只读时尝试安装到个人 ~/Applications。若路径变化，请按弹窗中的实际位置打开新版。目录权限、系统安全检查或网络仍可能阻止安装。2.9.2 的手动检查按钮有缺陷，启动检查仍可运行。旧版收不到提示时可用上方链接。
 - **从 2.9.0 至 2.9.3 过渡**　2.9.0 和 2.9.1 只能下载 ZIP。若无法在应用内安装，退出旧版，在“下载”中解压并打开新版。检测到 /Applications 或 ~/Applications 下匹配的旧版 JCW.app 后，按「安装到原位置」。应用会重新下载签名包、校验并安装。重开原位置的应用即可。
 - **联网检测**　在设置中点击「检测网络（不使用密钥）」。检测仅访问 OpenAI 模型列表，不发送密钥或消息。Mac 可读取系统手动设置的 HTTPS 代理，暂不支持 PAC 脚本。连接超时请检查 DNS 和网络策略。
@@ -74,7 +82,7 @@ JCW 是独立开发的 Windows 编程工作台。一个 EXE 内置简体中文�
 2. 在 Windows 10 或 11 x64 上运行。需要 .NET Framework 4.8。内置浏览器需要 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)，Git 功能需要 [Git for Windows](https://gitforwindows.org/)。
 3. 按 **Ctrl+K** 打开本地工具，或在输入框输入「打开项目」「打开浏览器」「启动记事本」。连接模型时，请在设置里使用自己的 API Key。分享程序只需复制 EXE，切勿分享密钥或用户数据目录。
 
-### 2.9.8 · 用交接 MD 开新聊天
+### 2.9.9 · 用交接 MD 开新聊天
 
 1. 按 **Ctrl+Shift+H** 或输入「生成交接 MD」。JCW 在本机提取目标、最近要求、答复片段、文件路径和待办，不调用模型。
 2. 核对遗漏、敏感信息和下一步。可只保存 Markdown，也可选择「保存并开新聊天」。新聊天只载入交接文字作为草稿，由你决定何时发送。发送后仍按模型用量计费。
@@ -108,6 +116,14 @@ JCW 是独立开发的 Windows 编程工作台。一个 EXE 内置简体中文�
 
 ## English
 
+### 2.9.9 · Design canvas
+
+- Type `Open canvas` or click Canvas below a gallery image. Import PNG, JPEG or .jcw files. Scroll to zoom, drag empty space to pan and resize layers from the bottom right corner. Only the artboard is exported to PNG.
+- Type `Add text Summer`, `Grid` or `Palette` inside the canvas. Layers, undo, layout, color extraction and exports run locally. Save project writes a .jcw file with embedded images to Downloads. Save manually before closing. Project limit is around 21 MB.
+- Draw a rectangle or use the freehand lasso. Once approved, **the entire artboard and mask** go to OpenAI. Local compositing preserves pixels outside the selection in the new layer. Original layers remain editable. Automatic object segmentation is unavailable.
+- Auto uses GPT Image 2 for initial generations and GPT Image 2.6 Flare for reference edits. Type `Image model auto` to clear a manual override. Recreate existing image schedules to approve the model changes. Access depends on your account.
+- Try `Batch images 3 snowy peaks` (1–8) or `Brand kit monochrome coffee` (logo, poster, packaging and social card, four calls). Model requests may incur charges even if cancelled. No Lovart or Google account required.
+
 ### 2.9.8 · Images, workflows and isolated tasks
 
 Type commands directly in chat. Ask for `Image help` or `Workflows` for examples.
@@ -122,7 +138,7 @@ Type commands directly in chat. Ask for `Image help` or `Workflows` for examples
 | Manage | `Show workflow poster`, `Delete workflow poster` |
 
 - Chain up to 16 steps using text, image generation, edits, analysis, image export and save text. Gallery, templates and exports stay local. Removing a chat retains gallery files. Up to four reference images totaling 20 MB.
-- Approved model steps send relevant prompts and images to OpenAI and incur charges. Availability depends on your account. Use `Image model gpt-image-1.5` to change the model. Each scheduled run uses the approved configuration. Reschedule after template or model changes. Completed steps may cost money even when a later step fails.
+- Approved model steps send relevant prompts and images to OpenAI and incur charges. Availability depends on your account. Use `Image model gpt-image-2.6-flare` to change the model. Each scheduled run uses the approved configuration. Reschedule after template or model changes. Completed steps may cost money even when a later step fails.
 - Right-click New task to choose a project folder or worktree. Type `Worktree` to create a separate branch from HEAD under a chosen folder. Requires Git and a commit. Uncommitted changes stay in the original folder.
 - Right-click a task to remove a single entry. Removing a project affects chats sharing that path. Use Projects → Archived on Windows or type `Restore project` on Mac for the most recent removal. Review paused schedules. Schedule states have color and text indicators.
 - This code update requires one full client download and restart through the app. Mac is an unnotarized preview, untested on Mac hardware.
@@ -140,7 +156,7 @@ Type commands directly in chat. Ask for `Image help` or `Workflows` for examples
 - Built-in desktop actions show a glowing edge and a JCW indicator without moving your mouse. Windows marks the target control or web button. Mac shows a preview before opening an app, web page, folder or terminal. Esc cancels pending actions before dispatch. It cannot undo completed actions or cover independent third-party scripts.
 - Windows users can keep the file named JCW.exe in a fixed writable location and point both shortcuts there. This entry checks for verified local updates and the new build attempts to refresh the original copy. A locked or read-only file can still redirect to the local update cache. Mac updates the same JCW.app when writable.
 
-### 2.9.8 · Chat, background tasks and permissions
+### 2.9.9 · Chat, background tasks and permissions
 
 - Try “Create schedule daily 09:00 review project”, “Every 10 minutes review project”, “Show schedules”, “Pause schedule 1”, “Resume schedule 1” or “Delete schedule 1”. Times are local. Matching and managing commands is local. Model runs use API credit.
 - Schedules start read-only. Type “Schedule 1 full access” and confirm the project and task, or choose full access during creation. Each run can execute commands, use the network and read, change or delete files outside the project with your account privileges. Authorization persists across restarts. Use “Schedule 1 read only” to revoke future access. Stop active runs separately.
@@ -150,16 +166,16 @@ Type commands directly in chat. Ask for `Image help` or `Workflows` for examples
 
 **Model picker**　Click the model below the prompt to switch. In Settings enter your OpenAI API key and verify to fetch candidates. Presets do not guarantee access. Selection sends no chat request.
 
-**Local actions and small updates**　Recognized UI commands, search, handoffs and model changes run locally. Use `/local` to prevent unrecognized commands going to a model and `/auto` to resume. Signed data packs refresh model presets, shortcuts and templates in the app. Code changes and upgrading to 2.9.8 still require the app package. Both platforms ship together with separate manifests. Chats, files and keys are not synced.
+**Local actions and small updates**　Recognized UI commands, search, handoffs and model changes run locally. Use `/local` to prevent unrecognized commands going to a model and `/auto` to resume. Signed data packs refresh model presets, shortcuts and templates in the app. Code changes and upgrading to 2.9.9 still require the app package. Both platforms ship together with separate manifests. Chats, files and keys are not synced.
 
 ### macOS preview · Apple silicon and Intel
 
-[Download JCW 2.9.8 Universal](https://github.com/JiachenLiu1117/JCW/releases/download/v2.9.8/JCW-2.9.8-macOS.zip) for macOS 14 or later. For a new installation, put JCW.app in a writable Applications directory. **Ad hoc signed only, not Apple notarized or tested on a Mac. macOS may block launch.** Follow [Apple’s guidance](https://support.apple.com/en-us/102445).
+[Download JCW 2.9.9 Universal](https://github.com/JiachenLiu1117/JCW/releases/download/v2.9.9/JCW-2.9.9-macOS.zip) for macOS 14 or later. For a new installation, put JCW.app in a writable Applications directory. **Ad hoc signed only, not Apple notarized or tested on a Mac. macOS may block launch.** Follow [Apple’s guidance](https://support.apple.com/en-us/102445).
 
 - Choose a language and enter your own OpenAI API key. The key stays in memory for this session. Chat history is stored locally as plain text in ~/Library/Application Support/JCW. Requests and relevant context go to OpenAI.
 - “Open project”, “New chat”, “Open settings” and “Export handoff” run locally. Right-click to remove a project and its chats while keeping files. Review Markdown excerpts in Downloads before sharing.
 - Chat connects directly to OpenAI. Projects start read-only with optional write access for trusted folders. The first project task downloads and verifies Codex CLI 0.130.0 from npm for your Mac.
-- **Updates**　2.9.8 shows the version and update status in the sidebar. Startup and six-hour checks use a fallback GitHub API and retry after failures. Click Download & install, then Restart now after tasks finish. The old process exits after the new window confirms launch.
+- **Updates**　2.9.9 shows the version and update status in the sidebar. Startup and six-hour checks use a fallback GitHub API and retry after failures. Click Download & install, then Restart now after tasks finish. The old process exits after the new window confirms launch.
 - A read-only location triggers an attempt to install in ~/Applications. Reopen the path shown in the dialog if it changes. Permissions, network conditions or macOS security checks can still prevent installation. Manual checking in 2.9.2 was broken. Use startup checks or the direct download above.
 - **Upgrading from 2.9.0 through 2.9.3**　If in-app installation fails, quit the old app and open the extracted new app from Downloads. For a recognized older JCW.app in /Applications or ~/Applications, choose Install in place. JCW retrieves and verifies the signed package. Reopen the original application path.
 - **Network check**　Settings → Test network without key checks the OpenAI models endpoint without sending a key or messages. Supports manual macOS HTTPS proxy settings. PAC scripts are unsupported.
@@ -178,7 +194,7 @@ JCW is an independent Windows coding workspace powered by a local Codex CLI engi
 2. Run on Windows 10 or 11 x64 with .NET Framework 4.8. The browser requires [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Git tools require [Git for Windows](https://gitforwindows.org/).
 3. Press **Ctrl+K** to explore local tools. Try “open project”, “open browser” or “launch Notepad”. For AI tasks, enter your own API key in Settings. Share only the EXE. Keep keys and local app data private.
 
-### 2.9.8 · Start fresh with a Markdown handoff
+### 2.9.9 · Start fresh with a Markdown handoff
 
 1. Press **Ctrl+Shift+H** or type “create handoff”. JCW extracts the goal, recent requests, reply excerpts, file paths and pending steps locally without a model call.
 2. Check for omissions and sensitive information. Save the Markdown file or choose **Save and start new chat**. The new draft contains the handoff text. Nothing is sent until you send the draft. Normal API charges then apply.
