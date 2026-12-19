@@ -1,5 +1,12 @@
 # JCW · 更新日志 / Changelog
 
+
+## [2.10.1](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.10.1)
+
+- 对话内预览图片、彩色链接、代码块和复制。简化工具栏，默认 PNG，导出按文件夹整理。 下载根目录未指定子目录时使用 JCW 文件夹。已有格式偏好继续有效。代码块只显示和复制，不会自动运行。
+- Inline images, colored links, copyable code blocks, compact toolbars, PNG defaults and grouped exports. Exports to the Downloads root use the JCW folder. Existing format preferences are preserved. Code blocks never run automatically.
+- Windows 已验证真实 PNG 生图与缩放。Mac 仍为未公证预览版，尚未实机验证。 / Live PNG generation and zoom verified on Windows. Mac is an unnotarized preview without device testing.
+
 ## [2.10.0](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.10.0)
 
 - 试试「生成咖啡包装效果图，保存到下载/未命名文件夹/包装.png」。输入「图片保存在哪里」查看图库原件路径。「保存到下载/包装.webp」可本地转存。Windows 新版重复启动时唤起现有窗口，仍可并行执行任务。首次升级请退出所有旧版。Mac 可直接切换权限。未选项目时自动使用应用旁的 default 子目录，无法写入时回退到个人目录。
