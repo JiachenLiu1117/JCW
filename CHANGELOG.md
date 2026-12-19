@@ -1,5 +1,17 @@
 # JCW · 更新日志 / Changelog
 
+### Windows 3.0.19
+
+#### 简体中文
+
+- 右键项目名，选择“从 Workshop 移除项目”。仅移除本机入口，共享和本地文件不变。项目菜单已取消文件夹删除功能。
+- 原有对话显示在“聊天”下，重新添加相同路径后自动归组。删除任务只针对该条聊天。定时任务继续按原设置运行，如需停止请单独暂停。
+
+#### English
+
+- Right-click a project and choose Remove project from Workshop. Only the local shortcut is removed. Shared and local files remain intact. The project menu no longer offers folder deletion.
+- Conversations remain under Chats. Reconnecting the same path regroups them. Deleting a task affects only that chat. Schedules retain their settings. Pause them separately if needed.
+
 ### Windows 3.0.18
 
 #### 简体中文
