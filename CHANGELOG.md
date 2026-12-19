@@ -1,5 +1,15 @@
 # JCW · 更新日志 / Changelog
 
+### Windows 3.0.17
+
+#### 简体中文
+
+左栏直接显示全部项目，包括空项目。点击项目名展开或收起，右键重命名或删除，点 + 在项目中新建任务。历史、并行和定时任务按项目分组。搜索临时展开结果，清空后恢复折叠状态。
+
+#### English
+
+The sidebar lists all projects, including empty folders. Click a name to expand or collapse, right-click to rename or remove, and use + to start a task. History, parallel tasks and schedules are grouped by project. Clearing search restores saved folds.
+
 ### Windows 3.0.16
 
 #### 简体中文
