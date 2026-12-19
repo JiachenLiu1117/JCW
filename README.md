@@ -1,17 +1,19 @@
 # JCW · Jiachen Workshop
 
-**Windows x64 · 3.0.17** · [简体中文](#简体中文) · [English](#english) · [Changelog](CHANGELOG.md)
+**Windows x64 · 3.0.18** · [简体中文](#简体中文) · [English](#english) · [Changelog](CHANGELOG.md)
 
 ## 简体中文
 
-[下载 Windows 3.0.17](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.17/JCW-3.0.17.exe) · [Mac 2.10.0 预览版](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
+[下载 Windows 3.0.18](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.18/JCW-3.0.18.exe) · [Mac 2.10.0 预览版](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
 
-### Windows 3.0.17
+### Windows 3.0.18
+
+- 右键左栏项目名或“管理 → 已移除”中的项目，选择“删除项目及本地文件…”，核对完整路径后点“移入回收站”。整个文件夹及其子目录将移入 Windows 回收站，同步盘可能同步删除。恢复文件请使用回收站。
 
 - 左栏直接显示全部项目，包括空项目。点击项目名展开或收起，右键重命名或删除，点 + 在项目中新建任务。历史、并行和定时任务按项目分组。搜索临时展开结果，清空后恢复折叠状态。
 
-- 点击“打开项目”旁的“管理”，直接删除或恢复项目。右键任务可分别选择“删除任务”和“删除项目（保留文件）”。
-- 确认时显示完整路径。只隐藏对应路径的历史对话，暂停关联计划。磁盘文件、子目录和同名项目保留。临时聊天关闭后无法恢复。
+- 点击“打开项目”旁的“管理”，移除或恢复项目记录。右键任务可分别选择“删除任务”和“仅从列表移除（保留文件）”。
+- 仅从列表移除时，只隐藏对应路径的历史对话，暂停关联计划。磁盘文件、子目录和同名项目保留。临时聊天关闭后无法恢复。
 - 在“管理 → 已移除”恢复项目，计划需手动启用。空项目和不可用路径也能管理。其他项目正在运行时仍可操作。
 
 - 确认和取消按钮在操作位置附近显示。按 Esc 取消，长说明可以滚动。
@@ -34,14 +36,16 @@
 
 ## English
 
-[Download Windows 3.0.17](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.17/JCW-3.0.17.exe) · [Mac 2.10.0 Preview](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
+[Download Windows 3.0.18](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.18/JCW-3.0.18.exe) · [Mac 2.10.0 Preview](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
 
-### Windows 3.0.17
+### Windows 3.0.18
+
+- Right-click a project in the sidebar or Manage → Removed. Choose Delete project and local files and check the full path before selecting Move to Recycle Bin. This includes all subfolders. Synced deletions can propagate. Restore files from the Windows Recycle Bin.
 
 - The sidebar lists all projects, including empty folders. Click a name to expand or collapse, right-click to rename or remove, and use + to start a task. History, parallel tasks and schedules are grouped by project. Clearing search restores saved folds.
 
 - Choose Manage beside Open project. Right-click a task to delete just the task or remove its project.
-- Check the full path before confirming. Only matching chats are hidden and associated schedules paused. Files, nested projects and namesakes stay intact. Temporary chats cannot be recovered after closing.
+- With Remove from list, matching chats are hidden and associated schedules paused. Files, nested projects and namesakes stay intact. Temporary chats cannot be recovered after closing.
 - Restore projects under Manage → Removed. Resume schedules manually. Empty projects and offline paths can be managed while other projects run.
 
 - Compact confirmations appear near the action. Press Esc to cancel and scroll for longer details.

@@ -1,5 +1,15 @@
 # JCW · 更新日志 / Changelog
 
+### Windows 3.0.18
+
+#### 简体中文
+
+右键左栏项目名或“管理 → 已移除”中的项目，选择“删除项目及本地文件…”，核对完整路径后点“移入回收站”。整个文件夹及其子目录将移入 Windows 回收站，同步盘可能同步删除。恢复文件请使用回收站。
+
+#### English
+
+Right-click a project in the sidebar or Manage → Removed. Choose Delete project and local files and check the full path before selecting Move to Recycle Bin. This includes all subfolders. Synced deletions can propagate. Restore files from the Windows Recycle Bin.
+
 ### Windows 3.0.17
 
 #### 简体中文
