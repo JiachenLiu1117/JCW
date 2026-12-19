@@ -1,19 +1,21 @@
 # JCW · Jiachen Workshop
 
-**Windows x64 + macOS Universal Preview · 2.10.1** · [更新日志 / Changelog](CHANGELOG.md) · [简体中文](#简体中文) · [English](#english) · [Releases](https://github.com/JiachenLiu1117/JCW/releases/latest)
-
-## [2.10.1](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.10.1)
-
-- 对话内预览图片、彩色链接、代码块和复制。简化工具栏，默认 PNG，导出按文件夹整理。 下载根目录未指定子目录时使用 JCW 文件夹。已有格式偏好继续有效。代码块只显示和复制，不会自动运行。
-- Inline images, colored links, copyable code blocks, compact toolbars, PNG defaults and grouped exports. Exports to the Downloads root use the JCW folder. Existing format preferences are preserved. Code blocks never run automatically.
-- Windows 已验证真实 PNG 生图与缩放。Mac 仍为未公证预览版，尚未实机验证。 / Live PNG generation and zoom verified on Windows. Mac is an unnotarized preview without device testing.
-
+**Windows x64 · 3.0.0   /   macOS Universal Preview · 2.10.0** · [更新日志 / Changelog](CHANGELOG.md) · [简体中文](#简体中文) · [English](#english) · [Releases](https://github.com/JiachenLiu1117/JCW/releases/latest)
 
 - 试试「生成咖啡包装效果图，保存到下载/未命名文件夹/包装.png」。输入「图片保存在哪里」查看图库原件路径。「保存到下载/包装.webp」可本地转存。Windows 新版重复启动时唤起现有窗口，仍可并行执行任务。首次升级请退出所有旧版。Mac 可直接切换权限。未选项目时自动使用应用旁的 default 子目录，无法写入时回退到个人目录。
 - Try “Generate a packaging mockup, save to Downloads/Design/Box.png”. Ask “Where is my image” for the gallery path or “Save image as Box.webp” to export locally. On Windows, quit older builds once. Reopening JCW then activates the running instance while parallel tasks remain available. Mac permission choices are available without picking a project. Unassigned tasks use separate folders under default beside the app, with a per-user fallback.
 
 
 ## 简体中文
+
+### [Windows 3.0.0](https://github.com/JiachenLiu1117/JCW/releases/tag/v3.0.0)
+
+[下载 Windows x64 单文件版](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.0/JCW-3.0.0.exe) · [Mac 继续使用 2.10.0](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.10.0)
+
+- 新任务页把输入框放在中央。下方可以选择文件夹、切换默认目录或创建 Git 工作树。选择已有目录会保留草稿，权限重置为只读。
+- 在设置中选择字体、对话字号（14–20）和缩放。Ctrl+B 收起侧栏，Ctrl+K 打开工具。滚动查看历史消息后可点向下箭头回到最新回复。
+- 代码块可单独复制。点击聊天中的图片可缩放，蓝色文件链接定位到本地文件。默认图片格式为 PNG，保留已有设置。未指定子目录的下载放在下载文件夹下的 JCW 中。
+- 这一版只升级 Windows。在应用内下载完整更新并重启即可。Mac 客户端保持原版。
 
 ### 2.10.0 · 本地拆层、媒体与流式聊天
 
@@ -134,6 +136,15 @@ JCW 是独立开发的 Windows 编程工作台。一个 EXE 内置简体中文�
 **安全与更新**　只打开可信项目。终端使用当前 Windows 账户权限，独立于模型沙箱。电脑操作只支持 Windows 可访问控件，网页操作只列出支持的链接和按钮。首次使用新版和检测到更新时会弹出日志。点击下载后自动校验签名与文件完整性，重新打开生效。更新清单签名不等于 Windows 代码签名。
 
 ## English
+
+### [Windows 3.0.0](https://github.com/JiachenLiu1117/JCW/releases/tag/v3.0.0)
+
+[Download the Windows x64 executable](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.0/JCW-3.0.0.exe) · [Mac remains on 2.10.0](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.10.0)
+
+- Start in the centered composer and choose a folder, a default directory or a Git worktree. Selecting an existing folder keeps your draft and resets access to read-only.
+- Settings now includes fonts, chat size (14–20) and zoom. Ctrl+B toggles the sidebar and Ctrl+K opens tools. Scroll back in a conversation and use the down arrow to return to the latest reply.
+- Copy code blocks separately, zoom images and use blue file links to locate files. PNG is the default unless customized. Downloads without a subfolder go under Downloads/JCW.
+- This is a Windows-only release. Download the full update in the app and restart.
 
 ### 2.10.0 · Local layers, media and streaming chat
 
