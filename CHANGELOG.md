@@ -1,5 +1,10 @@
 # JCW · 更新日志 / Changelog
 
+## [2.9.4](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.4)
+
+- Mac 侧栏显示版本与检查结果，支持手动检查、失败重试和 GitHub 备用下载入口。只读位置尝试改装到个人应用程序目录。安装后可以重启新版，确认启动后再退出旧版。Windows 同步发布，沿用现有安装流程。
+- Mac adds visible version and status, manual checks, automatic retries, a backup GitHub route and a user Applications fallback. Restart waits for the new copy to confirm launch. Windows ships with the existing installer.
+
 ## [2.9.3](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.3)
 
 - Mac 读取 macOS 手动配置的 HTTPS 代理。聊天、模型列表和项目任务使用相同的代理选择逻辑。设置中新增不带密钥的网络检测，连接错误区分域名解析、证书和超时。Windows 同版发布，沿用原有网络逻辑。
