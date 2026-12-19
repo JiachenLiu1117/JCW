@@ -1,5 +1,11 @@
 # JCW · 更新日志 / Changelog
 
+## [2.9.8](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.8)
+
+- 对话生图、改图、看图、本机图库和可定时执行的工作流。新增 Git 工作树、可选项目文件夹和计划状态颜色。Windows 区分单任务删除和批量归档，移除当前项目后可继续新建任务。Mac 可恢复最近移除的项目。
+- Create, edit and analyze images, browse a local gallery and schedule reusable workflows. Choose folders, start Git worktrees and identify schedule states by color. Windows separates task deletion from bulk archive and handles an empty project list. Mac can restore the last removed project.
+- 通过应用内更新下载完整客户端并重启。Mac 未公证，未做实机验证。 / Download and restart in-app. Mac is an unnotarized preview without on-device testing.
+
 ## [2.9.7](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.7)
 
 - Mac 纯聊天刷新代理、使用新连接和流式接收。检测网络无需密钥，刷新模型会标记账号未列出的选项。双端聊天断线保留草稿，提交状态不明时不自动重发。
