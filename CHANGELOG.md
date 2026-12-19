@@ -1,5 +1,11 @@
 # JCW · 更新日志 / Changelog
 
+## [2.9.6](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.6)
+
+- 运行时新建独立任务。最多四条计划并行。内置电脑操作增加边缘提示、JCW 标记和执行前 Esc 取消。Windows 可同步更新固定入口 JCW.exe。
+- Start a separate task while running. Up to four concurrent schedules. Built-in desktop actions show a glowing edge and a JCW marker with Esc cancellation before dispatch. Windows supports refreshing a fixed JCW.exe.
+- Mac 为未公证预览版，尚未在 Mac 实机验证。 / Mac is an unnotarized preview, not tested on Mac hardware.
+
 ## [2.9.5](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.5)
 
 - 补齐当前任务的右键删除入口，增加 ⋯ 菜单。关闭窗口最小化。支持用对话创建和管理计划、按名称调用插件与技能。交互审批可选一次、两小时或完全访问。每条计划可单独确认持久完全访问，默认只读。
