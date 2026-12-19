@@ -1,21 +1,23 @@
 # JCW · Jiachen Workshop
 
-**Windows x64 + macOS Universal Preview · 2.9.1** · [更新日志 / Changelog](CHANGELOG.md) · [简体中文](#简体中文) · [English](#english) · [Releases](https://github.com/JiachenLiu1117/JCW/releases/latest)
+**Windows x64 + macOS Universal Preview · 2.9.2** · [更新日志 / Changelog](CHANGELOG.md) · [简体中文](#简体中文) · [English](#english) · [Releases](https://github.com/JiachenLiu1117/JCW/releases/latest)
 
 ## 简体中文
 
 **切换模型**　直接点输入框下的模型名，在下拉列表选择。打开设置，输入自己的 OpenAI API Key 并点“验证并获取模型”，可刷新当前账号的候选模型。预设列表不代表账号权限。选择不发聊天请求，使用模型才会计费。
 
-**本地操作与小更新**　打开项目、设置、搜索、交接文件、换模型等已识别的界面操作由本机处理。输入“仅本地操作”可防止未识别的指令发给模型，输入“恢复自动模式”退出。应用定期从 GitHub 检查签名数据包，更新候选模型、指令别名和快捷模板，无需替换主程序。程序代码变更和首次升级至 2.9.1 仍需安装包。两个平台同批发布，各自检查清单，不同步私人聊天、文件和密钥。
+**本地操作与小更新**　打开项目、设置、搜索、交接文件、换模型等已识别的界面操作由本机处理。输入“仅本地操作”可防止未识别的指令发给模型，输入“恢复自动模式”退出。应用定期从 GitHub 检查签名数据包，更新候选模型、指令别名和快捷模板，无需替换主程序。程序代码变更和首次升级至 2.9.2 仍需安装包。两个平台同批发布，各自检查清单，不同步私人聊天、文件和密钥。
 
 ### macOS 预览版 · Apple 芯片和 Intel
 
-[下载 JCW 2.9.1 通用包](https://github.com/JiachenLiu1117/JCW/releases/download/v2.9.1/JCW-2.9.1-macOS.zip)，适用于 macOS 14 及以上。解压后将 JCW.app 拖到“应用程序”。**仅有本地签名，未经 Apple 公证，尚未在 Mac 实机验证，系统可能阻止打开。** 请遵循 [Apple 安全提示](https://support.apple.com/zh-cn/102445)。
+[下载 JCW 2.9.2 通用包](https://github.com/JiachenLiu1117/JCW/releases/download/v2.9.2/JCW-2.9.2-macOS.zip)，适用于 macOS 14 及以上。首次安装时将 JCW.app 放入可写的“应用程序”目录。**仅有本地签名，未经 Apple 公证，尚未在 Mac 实机验证，系统可能阻止打开。** 请遵循 [Apple 安全提示](https://support.apple.com/zh-cn/102445)。
 
 - 首次启动选择语言并输入自己的 OpenAI 官方 API Key。密钥只在本次运行中使用。聊天记录以明文保存在本机 ~/Library/Application Support/JCW。发送内容及任务所需上下文会提交给 OpenAI。
 - 输入“打开项目”“新聊天”“打开设置”“生成交接 MD”等可在本地操作。右键移除项目会删除关联聊天，保留磁盘文件。交接 MD 是最近对话摘录，保存在下载目录，分享前请检查内容。
 - 仅聊天直接连接 OpenAI。项目默认只读，可授权写入。首次项目任务从 npm 下载并校验对应架构的 Codex CLI 0.130.0。仅对信任的项目授权。
-- 启动时检查 mac-latest.json。发现新版会点亮下载按钮，验证后在 Finder 显示 ZIP。退出应用，解压并手动替换。更新日志需手动关闭。
+- 从 2.9.2 开始，点击「下载更新」会自动下载、验签并原位安装。看到「已安装 · 重启生效」后退出并重新打开 JCW。更新日志需手动关闭。安装目录必须可写且支持原子交换。安装后校验失败时会尝试恢复旧版。
+- **从 2.9.0 或 2.9.1 过渡**　旧版只能下载 ZIP。退出旧版，在“下载”中解压并打开新版。检测到 /Applications 或 ~/Applications 下匹配的旧版 JCW.app 后，按「安装到原位置」。应用会重新下载签名包、校验并安装。重开原位置的应用即可。
+- **出现 Load failed**　旧版可使用上面的直链。新版优先走原生通信，启动时检测连接。若出现错误，请区分本地连接、GitHub 更新和 OpenAI 接口提示。无需在错误报告中提供密钥。
 - ⌘K 打开工具。输入“打开浏览器 https://example.com”“启动 Safari”“Git”“查找文件 README”“接入当前项目长期任务”“继续长期任务”。长期任务通过关联的 MD 和本地聊天接续。仅在你发送草稿后调用模型。普通聊天最多带最近 4 条历史，每条最多 1500 字符，项目模式保留最近部分上下文。
 - ⌘Enter 将任务加入只读队列。“每天九点检查项目”会先让你确认。模型任务使用额度，需要应用运行、空闲且密钥可用。到期未运行的重复任务在下次满足条件时合并执行一次。
 - 下方其余说明适用于 Windows。Mac 目前支持独立网页窗口、应用启动和文本附件。尚无 Windows 版的网页控件操作、原生语音、第三方接口、图片/PDF 上传及完整长期任务自动执行。
@@ -30,7 +32,7 @@ JCW 是独立开发的 Windows 编程工作台。一个 EXE 内置简体中文�
 2. 在 Windows 10 或 11 x64 上运行。需要 .NET Framework 4.8。内置浏览器需要 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)，Git 功能需要 [Git for Windows](https://gitforwindows.org/)。
 3. 按 **Ctrl+K** 打开本地工具，或在输入框输入「打开项目」「打开浏览器」「启动记事本」。连接模型时，请在设置里使用自己的 API Key。分享程序只需复制 EXE，切勿分享密钥或用户数据目录。
 
-### 2.9.1 · 用交接 MD 开新聊天
+### 2.9.2 · 用交接 MD 开新聊天
 
 1. 按 **Ctrl+Shift+H** 或输入「生成交接 MD」。JCW 在本机提取目标、最近要求、答复片段、文件路径和待办，不调用模型。
 2. 核对遗漏、敏感信息和下一步。可只保存 Markdown，也可选择「保存并开新聊天」。新聊天只载入交接文字作为草稿，由你决定何时发送。发送后仍按模型用量计费。
@@ -66,16 +68,18 @@ JCW 是独立开发的 Windows 编程工作台。一个 EXE 内置简体中文�
 
 **Model picker**　Click the model below the prompt to switch. In Settings enter your OpenAI API key and verify to fetch candidates. Presets do not guarantee access. Selection sends no chat request.
 
-**Local actions and small updates**　Recognized UI commands, search, handoffs and model changes run locally. Use `/local` to prevent unrecognized commands going to a model and `/auto` to resume. Signed data packs refresh model presets, shortcuts and templates in the app. Code changes and upgrading to 2.9.1 still require the app package. Both platforms ship together with separate manifests. Chats, files and keys are not synced.
+**Local actions and small updates**　Recognized UI commands, search, handoffs and model changes run locally. Use `/local` to prevent unrecognized commands going to a model and `/auto` to resume. Signed data packs refresh model presets, shortcuts and templates in the app. Code changes and upgrading to 2.9.2 still require the app package. Both platforms ship together with separate manifests. Chats, files and keys are not synced.
 
 ### macOS preview · Apple silicon and Intel
 
-[Download JCW 2.9.1 Universal](https://github.com/JiachenLiu1117/JCW/releases/download/v2.9.1/JCW-2.9.1-macOS.zip) for macOS 14 or later. Unzip and drag JCW.app to Applications. **Ad hoc signed only, not Apple notarized or tested on a Mac. macOS may block launch.** Follow [Apple’s guidance](https://support.apple.com/en-us/102445).
+[Download JCW 2.9.2 Universal](https://github.com/JiachenLiu1117/JCW/releases/download/v2.9.2/JCW-2.9.2-macOS.zip) for macOS 14 or later. For a new installation, put JCW.app in a writable Applications directory. **Ad hoc signed only, not Apple notarized or tested on a Mac. macOS may block launch.** Follow [Apple’s guidance](https://support.apple.com/en-us/102445).
 
 - Choose a language and enter your own OpenAI API key. The key stays in memory for this session. Chat history is stored locally as plain text in ~/Library/Application Support/JCW. Requests and relevant context go to OpenAI.
 - “Open project”, “New chat”, “Open settings” and “Export handoff” run locally. Right-click to remove a project and its chats while keeping files. Review Markdown excerpts in Downloads before sharing.
 - Chat connects directly to OpenAI. Projects start read-only with optional write access for trusted folders. The first project task downloads and verifies Codex CLI 0.130.0 from npm for your Mac.
-- Startup checks mac-latest.json. When Download lights up, click to verify and reveal the ZIP in Finder. Quit, unzip and replace the app manually. Dismiss release notes when finished.
+- From 2.9.2 onward, click Download to verify and install in place. After the installation message, quit and reopen JCW. Dismiss release notes manually. The app directory must be writable and support atomic swaps. A failed post-install check triggers a rollback attempt.
+- **Upgrading from 2.9.0 or 2.9.1**　Quit the old app and open the extracted new app from Downloads. For a recognized older JCW.app in /Applications or ~/Applications, choose Install in place. JCW retrieves and verifies the signed package. Reopen the original application path.
+- **Load failed**　Use the direct download above if the old client cannot connect. The new version probes a native bridge and distinguishes local, GitHub and OpenAI errors. Do not share API keys in reports.
 - ⌘K opens tools. Try “browser https://example.com”, “launch Safari”, “git”, “find files README”, “track project” and “resume task”. Resume from a linked Markdown handoff and review before sending. Chat includes up to four previous messages of 1,500 characters each.
 - ⌘Enter queues a read-only task. “Daily 09:00 review project” prompts for confirmation. Tasks use API credit and require an idle running app and a key. Missed recurring runs are coalesced.
 - The remaining instructions cover Windows. The Mac preview has a separate browser window, app launching and text attachments. Web control automation, native dictation, third-party providers, image/PDF uploads and full long-task automation remain Windows-only.
@@ -90,7 +94,7 @@ JCW is an independent Windows coding workspace powered by a local Codex CLI engi
 2. Run on Windows 10 or 11 x64 with .NET Framework 4.8. The browser requires [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Git tools require [Git for Windows](https://gitforwindows.org/).
 3. Press **Ctrl+K** to explore local tools. Try “open project”, “open browser” or “launch Notepad”. For AI tasks, enter your own API key in Settings. Share only the EXE. Keep keys and local app data private.
 
-### 2.9.1 · Start fresh with a Markdown handoff
+### 2.9.2 · Start fresh with a Markdown handoff
 
 1. Press **Ctrl+Shift+H** or type “create handoff”. JCW extracts the goal, recent requests, reply excerpts, file paths and pending steps locally without a model call.
 2. Check for omissions and sensitive information. Save the Markdown file or choose **Save and start new chat**. The new draft contains the handoff text. Nothing is sent until you send the draft. Normal API charges then apply.

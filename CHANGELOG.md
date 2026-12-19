@@ -1,5 +1,17 @@
 # JCW · 更新日志 / Changelog
 
+## [2.9.2](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.2)
+
+### 简体中文
+
+- Mac 新增原位自动安装。点击下载、验证签名和版本，安装后退出重开。若安装后校验未通过，尝试回滚。旧版首次需解压打开新版，检测到匹配的旧版后点「安装到原位置」。
+- 增加原生通信通道、启动连接检查和分来源的错误提示。Mac 仍为未公证的预览版，未经 Mac 实机验证。Windows 同版发布，沿用已有安装流程。
+
+### English
+
+- Mac updates now install in place on Download. Quit and reopen after verification. Failed post-install verification triggers rollback. Older clients must first open the extracted new app and choose Install in place when offered.
+- Native communication bridge, connection probe and clearer errors. Mac remains an unnotarized preview without on-device testing. Windows ships alongside with its existing installer.
+
 ## [2.9.1](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.1)
 
 ### 简体中文
