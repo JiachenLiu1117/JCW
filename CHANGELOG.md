@@ -1,5 +1,19 @@
 # JCW · 更新日志 / Changelog
 
+### Windows 3.0.16
+
+#### 简体中文
+
+- 点击“打开项目”旁的“管理”，直接删除或恢复项目。右键任务可分别选择“删除任务”和“删除项目（保留文件）”。
+- 确认时显示完整路径。只隐藏对应路径的历史对话，暂停关联计划。磁盘文件、子目录和同名项目保留。临时聊天关闭后无法恢复。
+- 在“管理 → 已移除”恢复项目，计划需手动启用。空项目和不可用路径也能管理。其他项目正在运行时仍可操作。
+
+#### English
+
+- Choose Manage beside Open project. Right-click a task to delete just the task or remove its project.
+- Check the full path before confirming. Only matching chats are hidden and associated schedules paused. Files, nested projects and namesakes stay intact. Temporary chats cannot be recovered after closing.
+- Restore projects under Manage → Removed. Resume schedules manually. Empty projects and offline paths can be managed while other projects run.
+
 ### Windows 3.0.15
 
 #### 简体中文

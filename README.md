@@ -1,12 +1,16 @@
 # JCW · Jiachen Workshop
 
-**Windows x64 · 3.0.15** · [简体中文](#简体中文) · [English](#english) · [Changelog](CHANGELOG.md)
+**Windows x64 · 3.0.16** · [简体中文](#简体中文) · [English](#english) · [Changelog](CHANGELOG.md)
 
 ## 简体中文
 
-[下载 Windows 3.0.15](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.15/JCW-3.0.15.exe) · [Mac 2.10.0 预览版](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
+[下载 Windows 3.0.16](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.16/JCW-3.0.16.exe) · [Mac 2.10.0 预览版](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
 
-### Windows 3.0.15
+### Windows 3.0.16
+
+- 点击“打开项目”旁的“管理”，直接删除或恢复项目。右键任务可分别选择“删除任务”和“删除项目（保留文件）”。
+- 确认时显示完整路径。只隐藏对应路径的历史对话，暂停关联计划。磁盘文件、子目录和同名项目保留。临时聊天关闭后无法恢复。
+- 在“管理 → 已移除”恢复项目，计划需手动启用。空项目和不可用路径也能管理。其他项目正在运行时仍可操作。
 
 - 确认和取消按钮在操作位置附近显示。按 Esc 取消，长说明可以滚动。
 - 听写直接写入聊天框。再点麦克风保留文字，按 Esc 撤销本次听写。
@@ -28,9 +32,13 @@
 
 ## English
 
-[Download Windows 3.0.15](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.15/JCW-3.0.15.exe) · [Mac 2.10.0 Preview](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
+[Download Windows 3.0.16](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.16/JCW-3.0.16.exe) · [Mac 2.10.0 Preview](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
 
-### Windows 3.0.15
+### Windows 3.0.16
+
+- Choose Manage beside Open project. Right-click a task to delete just the task or remove its project.
+- Check the full path before confirming. Only matching chats are hidden and associated schedules paused. Files, nested projects and namesakes stay intact. Temporary chats cannot be recovered after closing.
+- Restore projects under Manage → Removed. Resume schedules manually. Empty projects and offline paths can be managed while other projects run.
 
 - Compact confirmations appear near the action. Press Esc to cancel and scroll for longer details.
 - Dictate into the chat box. Click the microphone again to keep the text or press Esc to undo dictation.
