@@ -1,6 +1,6 @@
 # JCW · Jiachen Workshop
 
-**Windows x64** · [简体中文](#简体中文) · [English](#english) · [Releases](https://github.com/JiachenLiu1117/JCW/releases/latest)
+**Windows x64 · 2.9.0** · [更新日志 / Changelog](CHANGELOG.md) · [简体中文](#简体中文) · [English](#english) · [Releases](https://github.com/JiachenLiu1117/JCW/releases/latest)
 
 ## 简体中文
 
@@ -11,6 +11,19 @@ JCW 是独立开发的 Windows 编程工作台。一个 EXE 内置简体中文�
 1. 打开 [最新版本](https://github.com/JiachenLiu1117/JCW/releases/latest)，只下载 **JCW-版本号.exe**。无需单独安装 Python，无需下载 latest.json 或 Source code。
 2. 在 Windows 10 或 11 x64 上运行。需要 .NET Framework 4.8。内置浏览器需要 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)，Git 功能需要 [Git for Windows](https://gitforwindows.org/)。
 3. 按 **Ctrl+K** 打开本地工具，或在输入框输入「打开项目」「打开浏览器」「启动记事本」。连接模型时，请在设置里使用自己的 API Key。分享程序只需复制 EXE，切勿分享密钥或用户数据目录。
+
+### 2.9.0 · 用交接 MD 开新聊天
+
+1. 按 **Ctrl+Shift+H** 或输入「生成交接 MD」。JCW 在本机提取目标、最近要求、答复片段、文件路径和待办，不调用模型。
+2. 核对遗漏、敏感信息和下一步。可只保存 Markdown，也可选择「保存并开新聊天」。新聊天只载入交接文字作为草稿，由你决定何时发送。发送后仍按模型用量计费。
+3. 按 **Ctrl+K** 搜索「载入交接 MD」可再次使用文件。原项目对话保留在历史中。纯聊天可在同一窗口通过「交接前的纯聊天」恢复，关窗后清空。
+
+当引擎报告上下文已用约 65%、已发生压缩，或对话累计 12 条用户消息、约 2 万字符、涉及 12 个文件时，JCW 会提示交接。摘要采用本地摘录，请先检查内容。
+
+### 长期任务与升级
+
+- 输入「接入当前项目长期任务」关联项目根目录的交接文件，输入「长期任务状态」查看进度。仅本地跟踪不调用模型，另行启动的模型任务会计费，需应用运行、空闲且密钥可用。
+- 默认在启动时及每 6 小时检查更新。发现新版会显示更新日志并点亮下载按钮。点击下载后自动校验并安装，关闭并重新打开 JCW 生效。日志需手动关闭。
 
 ### 使用指南
 
@@ -40,6 +53,19 @@ JCW is an independent Windows coding workspace powered by a local Codex CLI engi
 1. Open the [latest release](https://github.com/JiachenLiu1117/JCW/releases/latest) and download only **JCW-version.exe**. Python is bundled. You can skip latest.json and the source archives.
 2. Run on Windows 10 or 11 x64 with .NET Framework 4.8. The browser requires [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Git tools require [Git for Windows](https://gitforwindows.org/).
 3. Press **Ctrl+K** to explore local tools. Try “open project”, “open browser” or “launch Notepad”. For AI tasks, enter your own API key in Settings. Share only the EXE. Keep keys and local app data private.
+
+### 2.9.0 · Start fresh with a Markdown handoff
+
+1. Press **Ctrl+Shift+H** or type “create handoff”. JCW extracts the goal, recent requests, reply excerpts, file paths and pending steps locally without a model call.
+2. Check for omissions and sensitive information. Save the Markdown file or choose **Save and start new chat**. The new draft contains the handoff text. Nothing is sent until you send the draft. Normal API charges then apply.
+3. Press **Ctrl+K** and choose **Load handoff** to reuse a file. Project chats stay in history. **Previous temporary chats** restores chat-only sessions in the same window until you close it.
+
+JCW suggests a handoff when reported context usage reaches about 65%, after compaction, or when the conversation reaches 12 user messages, 20,000 characters or 12 observed file changes. Review the excerpts before relying on them.
+
+### Long tasks and updates
+
+- In a project with a handoff file, type “connect long tasks”. Check progress with “long task status”. Local monitoring needs no model call. Explicit model jobs incur API charges and require JCW to be open, idle and configured.
+- By default JCW checks at startup and every six hours. An update lights up Download and opens release notes that stay visible until dismissed. Click Download to verify and install, then close and reopen JCW.
 
 ### Quick reference
 
