@@ -1,5 +1,10 @@
 # JCW · 更新日志 / Changelog
 
+## [2.9.3](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.3)
+
+- Mac 读取 macOS 手动配置的 HTTPS 代理。聊天、模型列表和项目任务使用相同的代理选择逻辑。设置中新增不带密钥的网络检测，连接错误区分域名解析、证书和超时。Windows 同版发布，沿用原有网络逻辑。
+- Mac reads manually configured HTTPS proxy settings for chat, model discovery and project tasks. Settings includes a key-free network check with clearer DNS, TLS and connection errors. Windows ships with its existing network behavior.
+
 ## [2.9.2](https://github.com/JiachenLiu1117/JCW/releases/tag/v2.9.2)
 
 ### 简体中文
