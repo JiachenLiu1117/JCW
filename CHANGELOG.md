@@ -1,5 +1,59 @@
 # JCW · 更新日志 / Changelog
 
+### Windows 3.0.24
+
+#### 简体中文
+
+- **定时任务**　在原对话输入「改成两小时」，正文会显示新的间隔和下次运行时间。「暂停定时」和「恢复定时」也有回执。普通追问立即发送，不会替换巡检指令。
+- **内置浏览器**　按 Ctrl+L，输入网址直接打开，输入关键词后按回车使用 Google 搜索。搜索词会发送给 Google，无需模型调用。
+- **升级**　Windows 3.0.1 及以上的 3.x 版本使用默认更新源时，会自动下载并校验此版本。看到「已安装 · 重启生效」后，退出 JCW 再打开。关闭窗口时选择最小化可保持定时任务运行。
+
+#### English
+
+- **Scheduled chats** — Type “change to 2 hours” in the original conversation. JCW replies with the new interval and next run. “Pause timer” and “resume timer” also show a reply. Ordinary follow-ups send immediately and leave the scheduled instructions intact.
+- **Built-in browser** — Press Ctrl+L and enter a URL to open it directly. Enter keywords and press Enter to search Google. Search terms go to Google without a model call.
+- **Updating** — Windows 3.x versions from 3.0.1 onward download and verify this release automatically on the default feed. When “Restart to apply” appears, quit and reopen JCW. Minimize instead of quitting to keep scheduled tasks running between updates.
+
+### Windows 3.0.23
+
+#### 简体中文
+
+- 定时器直接挂在聊天正文下方，普通消息立即发送。定时执行复用同一条对话，忙时顺延，保留草稿和旧记录。
+
+#### English
+
+- Timers now live under the transcript. Chat normally, pause or edit the timer inline. Runs reuse the same thread, wait for busy turns and preserve drafts and history.
+
+### Windows 3.0.22
+
+#### 简体中文
+
+- 巡检不再覆盖手动对话权限。可在任务和完整对话的权限菜单中确认后台权限，侧栏显示下次运行的权限。
+
+#### English
+
+- Scheduled runs preserve chat permissions. Set recurring access in the task or conversation menu and see the next run’s access in the sidebar.
+
+### Windows 3.0.21
+
+#### 简体中文
+
+- 每个定时任务只保留一个侧栏入口。重复运行沿用同一对话，点任务查看最近结果和历史记录。恢复失败时报告错误，不重复建聊天。
+
+#### English
+
+- Recurring runs reuse one conversation under one sidebar entry. Open the schedule to see results and history. Resume errors are reported without creating duplicate chats.
+
+### Windows 3.0.20
+
+#### 简体中文
+
+- 完全访问任务中输入「接管窗口」和目标，选择窗口并授权。支持视觉 API 截图、点击、拖动、滚动与导航键。Esc 或切换窗口停止。截图会发送到所选 API，按用量计费，可设置调用次数。
+
+#### English
+
+- Use /control in a full-access task. Select and authorize one window. Vision API actions include clicks, drags, scrolling and navigation keys. Esc or focus loss stops control. Screenshots go to your API. Usage charges and a configurable call limit apply.
+
 ### Windows 3.0.19
 
 #### 简体中文

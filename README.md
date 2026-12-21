@@ -1,12 +1,26 @@
 # JCW · Jiachen Workshop
 
-**Windows x64 · 3.0.19** · [简体中文](#简体中文) · [English](#english) · [Changelog](CHANGELOG.md)
+**Windows x64 · 3.0.24** · [简体中文](#简体中文) · [English](#english) · [Changelog](CHANGELOG.md)
 
 ## 简体中文
 
-[下载 Windows 3.0.19](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.19/JCW-3.0.19.exe) · [Mac 2.10.0 预览版](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
+[下载 Windows 3.0.24](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.24/JCW-3.0.24.exe) · [Mac 2.10.0 预览版](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
 
-### Windows 3.0.19
+### Windows 3.0.24
+
+- **定时任务**　在原对话输入「改成两小时」，正文会显示新的间隔和下次运行时间。「暂停定时」和「恢复定时」也有回执。普通追问立即发送，不会替换巡检指令。
+- **内置浏览器**　按 Ctrl+L，输入网址直接打开，输入关键词后按回车使用 Google 搜索。搜索词会发送给 Google，无需模型调用。
+- **升级**　Windows 3.0.1 及以上的 3.x 版本使用默认更新源时，会自动下载并校验此版本。看到「已安装 · 重启生效」后，退出 JCW 再打开。关闭窗口时选择最小化可保持定时任务运行。
+
+### 任务与权限
+
+- 定时器直接挂在聊天正文下方，普通消息立即发送。定时执行复用同一条对话，忙时顺延，保留草稿和旧记录。
+
+- 巡检不再覆盖手动对话权限。可在任务和完整对话的权限菜单中确认后台权限，侧栏显示下次运行的权限。
+
+- 每个定时任务只保留一个侧栏入口。重复运行沿用同一对话，点任务查看最近结果和历史记录。恢复失败时报告错误，不重复建聊天。
+
+- 完全访问任务中输入「接管窗口」和目标，选择窗口并授权。支持视觉 API 截图、点击、拖动、滚动与导航键。Esc 或切换窗口停止。截图会发送到所选 API，按用量计费，可设置调用次数。
 
 - 右键项目名，选择“从 Workshop 移除项目”。仅移除本机入口，共享和本地文件不变。项目菜单已取消文件夹删除功能。
 - 原有对话显示在“聊天”下，重新添加相同路径后自动归组。删除任务只针对该条聊天。定时任务继续按原设置运行，如需停止请单独暂停。
@@ -30,9 +44,23 @@
 
 ## English
 
-[Download Windows 3.0.19](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.19/JCW-3.0.19.exe) · [Mac 2.10.0 Preview](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
+[Download Windows 3.0.24](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.24/JCW-3.0.24.exe) · [Mac 2.10.0 Preview](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
 
-### Windows 3.0.19
+### Windows 3.0.24
+
+- **Scheduled chats** — Type “change to 2 hours” in the original conversation. JCW replies with the new interval and next run. “Pause timer” and “resume timer” also show a reply. Ordinary follow-ups send immediately and leave the scheduled instructions intact.
+- **Built-in browser** — Press Ctrl+L and enter a URL to open it directly. Enter keywords and press Enter to search Google. Search terms go to Google without a model call.
+- **Updating** — Windows 3.x versions from 3.0.1 onward download and verify this release automatically on the default feed. When “Restart to apply” appears, quit and reopen JCW. Minimize instead of quitting to keep scheduled tasks running between updates.
+
+### Tasks and permissions
+
+- Timers now live under the transcript. Chat normally, pause or edit the timer inline. Runs reuse the same thread, wait for busy turns and preserve drafts and history.
+
+- Scheduled runs preserve chat permissions. Set recurring access in the task or conversation menu and see the next run’s access in the sidebar.
+
+- Recurring runs reuse one conversation under one sidebar entry. Open the schedule to see results and history. Resume errors are reported without creating duplicate chats.
+
+- Use /control in a full-access task. Select and authorize one window. Vision API actions include clicks, drags, scrolling and navigation keys. Esc or focus loss stops control. Screenshots go to your API. Usage charges and a configurable call limit apply.
 
 - Right-click a project and choose Remove project from Workshop. Only the local shortcut is removed. Shared and local files remain intact. The project menu no longer offers folder deletion.
 - Conversations remain under Chats. Reconnecting the same path regroups them. Deleting a task affects only that chat. Schedules retain their settings. Pause them separately if needed.
