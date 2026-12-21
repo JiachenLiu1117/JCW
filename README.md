@@ -1,12 +1,15 @@
 # JCW · Jiachen Workshop
 
-**Windows x64 · 3.0.24** · [简体中文](#简体中文) · [English](#english) · [Changelog](CHANGELOG.md)
+**Windows x64 · 3.0.25** · [简体中文](#简体中文) · [English](#english) · [Changelog](CHANGELOG.md)
 
 ## 简体中文
 
-[下载 Windows 3.0.24](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.24/JCW-3.0.24.exe) · [Mac 2.10.0 预览版](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
+[下载 Windows 3.0.25](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.25/JCW-3.0.25.exe) · [Mac 2.10.0 预览版](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
 
-### Windows 3.0.24
+### Windows 3.0.25
+
+- 在项目对话里输入「持续执行，修复失败的测试并重新运行验证」。普通问答仍按单轮处理。
+- 明确要求持续执行的项目任务和巡检可在同一对话续跑。中间汇报不会直接标成任务完成。遇到人工停止、授权受限或重复无进展会停下并说明原因。新增累计推理用量，默认对支持的持续任务使用高推理，可手动调整。续跑按实际 API 用量计费。
 
 - **定时任务**　在原对话输入「改成两小时」，正文会显示新的间隔和下次运行时间。「暂停定时」和「恢复定时」也有回执。普通追问立即发送，不会替换巡检指令。
 - **内置浏览器**　按 Ctrl+L，输入网址直接打开，输入关键词后按回车使用 Google 搜索。搜索词会发送给 Google，无需模型调用。
@@ -44,9 +47,12 @@
 
 ## English
 
-[Download Windows 3.0.24](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.24/JCW-3.0.24.exe) · [Mac 2.10.0 Preview](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
+[Download Windows 3.0.25](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.25/JCW-3.0.25.exe) · [Mac 2.10.0 Preview](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
 
-### Windows 3.0.24
+### Windows 3.0.25
+
+- In a project chat, try “Keep working until the failing tests are fixed and rerun.” Ordinary questions still get one reply.
+- Explicit continuous tasks and inspections can continue in the same chat. Progress reports no longer imply success. Stops, denied access and repeated stalls end the run with a status. See cumulative reasoning usage. Supported continuous tasks default to high effort unless you choose another level. Extra turns incur API usage.
 
 - **Scheduled chats** — Type “change to 2 hours” in the original conversation. JCW replies with the new interval and next run. “Pause timer” and “resume timer” also show a reply. Ordinary follow-ups send immediately and leave the scheduled instructions intact.
 - **Built-in browser** — Press Ctrl+L and enter a URL to open it directly. Enter keywords and press Enter to search Google. Search terms go to Google without a model call.

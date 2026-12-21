@@ -1,5 +1,15 @@
 # JCW · 更新日志 / Changelog
 
+### Windows 3.0.25
+
+#### 简体中文
+
+- 明确要求持续执行的项目任务和巡检可在同一对话续跑。中间汇报不会直接标成任务完成。遇到人工停止、授权受限或重复无进展会停下并说明原因。新增累计推理用量，默认对支持的持续任务使用高推理，可手动调整。续跑按实际 API 用量计费。
+
+#### English
+
+- Explicit continuous tasks and inspections can continue in the same chat. Progress reports no longer imply success. Stops, denied access and repeated stalls end the run with a status. See cumulative reasoning usage. Supported continuous tasks default to high effort unless you choose another level. Extra turns incur API usage.
+
 ### Windows 3.0.24
 
 #### 简体中文
