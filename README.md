@@ -1,12 +1,14 @@
 # JCW · Jiachen Workshop
 
-**Windows x64 · 3.0.25** · [简体中文](#简体中文) · [English](#english) · [Changelog](CHANGELOG.md)
+**Windows x64 · 3.0.26** · [简体中文](#简体中文) · [English](#english) · [Changelog](CHANGELOG.md)
 
 ## 简体中文
 
-[下载 Windows 3.0.25](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.25/JCW-3.0.25.exe) · [Mac 2.10.0 预览版](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
+[下载 Windows 3.0.26](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.26/JCW-3.0.26.exe) · [Mac 2.10.0 预览版](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
 
-### Windows 3.0.25
+### Windows 3.0.26
+
+- 对话内可编辑表格、切换 11 种图表、筛选与分组汇总。输入「本地报表」或直接粘贴 Excel 多列表格，无需模型。支持复制与导出 Excel、CSV、TSV、Markdown、JSON、PNG 和交互式 HTML。编辑副本保存在本机，不改原消息。
 
 - 在项目对话里输入「持续执行，修复失败的测试并重新运行验证」。普通问答仍按单轮处理。
 - 明确要求持续执行的项目任务和巡检可在同一对话续跑。中间汇报不会直接标成任务完成。遇到人工停止、授权受限或重复无进展会停下并说明原因。新增累计推理用量，默认对支持的持续任务使用高推理，可手动调整。续跑按实际 API 用量计费。
@@ -47,9 +49,11 @@
 
 ## English
 
-[Download Windows 3.0.25](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.25/JCW-3.0.25.exe) · [Mac 2.10.0 Preview](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
+[Download Windows 3.0.26](https://github.com/JiachenLiu1117/JCW/releases/download/v3.0.26/JCW-3.0.26.exe) · [Mac 2.10.0 Preview](https://github.com/JiachenLiu1117/JCW/releases/download/v2.10.0/JCW-2.10.0-macOS.zip)
 
-### Windows 3.0.25
+### Windows 3.0.26
+
+- Edit tables, switch between 11 chart types, filter and group data in chat. Type /report or paste a multi-column spreadsheet locally. Copy or export Excel, CSV, TSV, Markdown, JSON, PNG and interactive HTML. Local edits leave messages intact.
 
 - In a project chat, try “Keep working until the failing tests are fixed and rerun.” Ordinary questions still get one reply.
 - Explicit continuous tasks and inspections can continue in the same chat. Progress reports no longer imply success. Stops, denied access and repeated stalls end the run with a status. See cumulative reasoning usage. Supported continuous tasks default to high effort unless you choose another level. Extra turns incur API usage.

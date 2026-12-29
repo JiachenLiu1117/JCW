@@ -1,5 +1,15 @@
 # JCW · 更新日志 / Changelog
 
+### Windows 3.0.26
+
+#### 简体中文
+
+- 对话内可编辑表格、切换 11 种图表、筛选与分组汇总。输入「本地报表」或直接粘贴 Excel 多列表格，无需模型。支持复制与导出 Excel、CSV、TSV、Markdown、JSON、PNG 和交互式 HTML。编辑副本保存在本机，不改原消息。
+
+#### English
+
+- Edit tables, switch between 11 chart types, filter and group data in chat. Type /report or paste a multi-column spreadsheet locally. Copy or export Excel, CSV, TSV, Markdown, JSON, PNG and interactive HTML. Local edits leave messages intact.
+
 ### Windows 3.0.25
 
 #### 简体中文
